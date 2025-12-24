@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding" defaultCharsetForPropertiesFiles="UTF-8">
+    <file url="file://$PROJECT_DIR$/springAI-01chat-deepseek/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-01chat-deepseek/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-02chat-openai/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-02chat-openai/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-03chat-MultiModels/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-03chat-MultiModels/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-04chat-StreamingOut/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-04chat-StreamingOut/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-05chat-Prompt/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-05chat-Prompt/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-06chat-PromptTemplate/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-06chat-PromptTemplate/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-07chat-Persistent/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-07chat-Persistent/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-08chat-text2image/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-08chat-text2image/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-09chat-text2voice/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-09chat-text2voice/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-10chat-MultiModal/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-10chat-MultiModal/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-11chat-embed2vector/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-11chat-embed2vector/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-12chat-RAG4AiOps/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-12chat-RAG4AiOps/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-13chat-ToolCalling/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-13chat-ToolCalling/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-14chat-mcp-server/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-14chat-mcp-server/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-15chat-mcp-client/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-15chat-mcp-client/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-16chat-mcpclient-call-baidumcp/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springAI-16chat-mcpclient-call-baidumcp/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+    <file url="PROJECT" charset="UTF-8" />
+  </component>
+</project>

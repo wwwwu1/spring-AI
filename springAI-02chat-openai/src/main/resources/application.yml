@@ -1,0 +1,59 @@
+server:
+  port: 6002
+  # 设置全局编码格式
+  servlet:
+    encoding:
+      enabled: true
+      charset: UTF-8
+      force: true
+#第1组：调用deepseek操作
+#spring:
+#  ai:
+#    openai:
+#      api-key: ${deepseek-api}
+#     # base-url: https://api.deepseek.com/v1 再使用时不要加v1，若使用则位v1/v1/....
+## spring-ai-starter-model-openai，它默认会把 OpenAI 的接口路径拼成：{base-url}/v1/chat/completions
+#      base-url: https://api.deepseek.com
+#      chat:
+#        options:
+#          model: deepseek-chat
+#第2组：调用阿里操作
+#spring:
+#  ai:
+#    openai:
+#      api-key: ${QianWen_Key}
+#      base-url: https://dashscope.aliyuncs.com/compatible-mode
+#      chat:
+#        options:
+#          model: qwen-plus
+
+# 第3组，通过openai协议调用阿里云百炼平台通过API调用DeepSeek系列模型的方法
+# https://bailian.console.aliyun.com/?tab=api#/api/?type=model&url=https%3A%2F%2Fhelp.aliyun.com%2Fdocument_detail%2F2868565.html&renderType=iframe
+#spring:
+#  ai:
+#    openai:
+#      api-key: ${QianWen_Key}
+#      base-url: https://dashscope.aliyuncs.com/compatible-mode
+#      chat:
+#        options:
+#          model: deepseek-v3
+# 第4组，通过openai协议调用月之暗面系列模型的方法
+#spring:
+#  ai:
+#    openai:
+#      api-key: ${KiMiApi_key}
+#      base-url: https://api.moonshot.cn
+#      chat:
+#        options:
+#          model: kimi-k2-0905-preview
+# 第5组，通过openai协议调用Gemini系列模型的方法
+spring:
+  ai:
+    openai:
+      api-key: ${GEMINI_API_KEY}
+      base-url: https://3309.wuyz11.xyz/v1beta/openai  #通过第三方api进行转发，绕过国内防火墙
+#      base-url: https://generativelanguage.googleapis.com/v1beta/openai/  无法访问，无代理操作不了
+      #base-url: https://wild-darkness-edc8.wuyanzhuo8.workers.dev/v1beta/openai/
+      chat:
+        options:
+          model: gemini-2.5-flash

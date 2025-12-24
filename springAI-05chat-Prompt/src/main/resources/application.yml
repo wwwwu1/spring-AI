@@ -1,0 +1,13 @@
+server:
+  port: 6005
+  servlet:
+    encoding:
+      charset: utf-8
+      force: true
+      enabled: true
+
+spring:
+  ai:
+    openai:
+      api-key: ${QianWen_Key}
+      base-url: https://dashscope.aliyuncs.com/compatible-mode

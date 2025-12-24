@@ -1,0 +1,13 @@
+server:
+  port: 6003
+  # 设置全局编码格式
+  servlet:
+    encoding:
+      enabled: true
+      charset: UTF-8
+      force: true
+spring:
+  ai:
+    openai:
+      api-key: ${QianWen_Key}
+      base-url: https://dashscope.aliyuncs.com/compatible-mode

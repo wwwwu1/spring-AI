@@ -1,0 +1,13 @@
+server:
+  port: 6001
+
+
+# https://docs.spring.io/spring-ai/reference/api/chat/deepseek-chat.html#_connection_properties
+spring:
+  ai:
+    deepseek:
+      api-key: ${deepseek-api}
+      base-url: https://api.deepseek.com
+      chat:
+        options:
+          model: deepseek-chat
